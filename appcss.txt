@@ -1,0 +1,165 @@
+@import "tailwindcss";
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+  height: 100vh;
+  background-color: rgba(193, 233, 246, 0.466);
+  
+
+
+}
+
+/* h1{
+    text-align: center;
+    font-size: 50px;
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: bold;
+    
+} */
+.heading {
+  font-size: 50px;
+  font-family: 'Times New Roman', Times, serif;
+  font-weight: bold;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+
+  padding: 10px 0 10px 0;
+  
+}
+
+
+.input-section {
+  
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 10px;
+}
+
+.input-section input {
+  background-color: #FAF9F6;
+  flex: 1 1 160px;
+  padding: 8px;
+  border: 1px solid #d1d5db;
+  border-radius: 4px;
+  font-size: 16px;
+}
+
+.input-section button {
+  padding: 8px 14px;
+  border: none;
+  border-radius: 4px;
+  font-size: 16px;
+  cursor: pointer;
+  background: #2563eb;
+  color: #ffffff;
+}
+
+input:focus {
+  outline: none;
+  border: 1px solid #8f9195;
+}
+
+button:hover {
+  background: #1d4ed8;
+}
+
+
+
+
+
+.cards-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 10px;
+  background-color: #FAF9F6;
+  padding: 10px;
+  width: 100%;
+
+}
+
+
+
+.card-city {
+  grid-column: 1 / -1;
+  padding: 40px;
+  text-align: center;
+  font-size: 30px;
+  font-weight: bold;
+  background-color: rgba(193, 233, 246, 0.466);
+}
+
+.card-coord {
+  grid-area: 2 / 1 / 2 / 1;
+  
+}
+
+.card-conditions{
+  grid-area: 2 / 2 / 2 / 3;
+  background-color: #32cd32;
+  
+}
+img{
+  height: 40px;
+  width: 40px;
+}
+
+.card-temperature {
+  grid-area: 2 / 3 / 3 / 5;
+  background-color: #f5d547;
+}
+
+.card-pressure {
+  grid-area: 2 / 5 / 2 / 6;
+  background-color: #ff8c00;
+}
+
+.card-visibility {
+  grid-area: 2 / 6 / 2 / 7;
+  background-color: #ff69b4;
+}
+
+.card-wind {
+  grid-area: 3 / 1 / 3 / 3;
+  background-color: #9370db;
+}
+
+.card-sea{
+  grid-area: 3 / 3 / 3 / 4;
+  background-color: #9370db;
+}
+
+.card-sun {
+  grid-area: 3 / 4 / 3 / 5;
+  background-color: #00ff7f;
+}
+.card-time {
+  grid-area: 3 / 5 / 3 / 6;
+  background-color: #00ff7f;
+}
+
+
+.card{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 20px 0 20px 20px;
+  gap: 16px;
+  background-color: rgba(193, 233, 246, 0.466);
+}
+h3{
+  font-weight: bold;
+  font-size: 18px;
+}
+p{
+  font-size: 18px;
+}
